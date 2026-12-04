@@ -5,6 +5,8 @@
 - PowerShell 7 or later (the manifest sets `PowerShellVersion = '7.0'`; `Invoke-NetworkScan` relies on `ForEach-Object -Parallel`).
 - Windows or Linux.
 
+These requirements describe the source on `main`. PowerShell Gallery release 1.2.0 requires PowerShell 7.2 or later.
+
 Some tasks have additional requirements:
 
 - `Invoke-BandwidthMonitor` draws a full-screen dashboard and needs an interactive terminal. Use `-AsObject` for scripted output.
